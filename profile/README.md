@@ -135,6 +135,23 @@ Quotes and transaction statements in one minute, free — VAT calculated automat
 [About the app](https://github.com/UWorld-Group/uworldquotation#readme) · [Release notes](https://github.com/UWorld-Group/uworldquotation/releases)
 <!-- /app:uworldquotation -->
 
+<!-- app:phonepc -->
+### PhonePC · 폰PC
+[![Latest release](https://img.shields.io/github/v/release/UWorld-Group/phonepc?label=Windows%20%7C%20macOS&logo=github&color=0a7bbd)](https://github.com/UWorld-Group/phonepc/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/UWorld-Group/phonepc/total?label=downloads&color=2ea043)](https://github.com/UWorld-Group/phonepc/releases)
+
+<img src="https://raw.githubusercontent.com/UWorld-Group/phonepc/main/screenshots/01-pc-mode-desktop.png" alt="PhonePC — PC mode with windows" width="360">
+
+One app, a whole desktop: 100+ built-in apps for documents, business, media, games, developer tools and on-device AI — running on your own device, even offline. Now with a notarized macOS DMG, smart-glasses support and Watch apps.
+앱 하나로 데스크톱 전체를 — 문서·업무·미디어·게임·개발 도구·온디바이스 AI까지 100개가 넘는 내장 앱을 내 기기 안에서, 인터넷 없이도. Apple 공증 macOS DMG, 스마트 안경·워치 앱까지.
+
+| Windows | macOS | Android | iPhone · iPad |
+|:---:|:---:|:---:|:---:|
+| [Download](https://github.com/UWorld-Group/phonepc/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/XPFFBC24DTK671) | [DMG](https://github.com/UWorld-Group/phonepc/releases/latest) | [Google Play](https://play.google.com/store/apps/details?id=com.DRSP.phonepc) | Coming soon |
+
+[About the app](https://github.com/UWorld-Group/phonepc#readme) · [Release notes](https://github.com/UWorld-Group/phonepc/releases)
+<!-- /app:phonepc -->
+
 <!-- /cat:productivity -->
 
 <!-- cat:lifestyle -->
