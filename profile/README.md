@@ -152,6 +152,21 @@ One app, a whole desktop: 100+ built-in apps for documents, business, media, gam
 [About the app](https://github.com/UWorld-Group/phonepc#readme) · [Release notes](https://github.com/UWorld-Group/phonepc/releases)
 <!-- /app:phonepc -->
 
+<!-- app:uworldremote -->
+### UWorld Remote · 유월드 리모트
+[![Latest release](https://img.shields.io/github/v/release/UWorld-Group/uworldremote?label=Windows%20%7C%20macOS&logo=github&color=0a7bbd)](https://github.com/UWorld-Group/uworldremote/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/UWorld-Group/uworldremote/total?label=downloads&color=2ea043)](https://github.com/UWorld-Group/uworldremote/releases)
+
+Control your own Windows and Mac computers from anywhere — directly, with no account and no middleman server. Register each device once with a 6-digit code or QR code; every connection is end-to-end encrypted.
+내 윈도우·맥 컴퓨터를 어디서나 — 계정도, 중간 서버도 없이 바로 원격 제어합니다. 기기는 6자리 번호나 QR 코드로 한 번만 등록하면 되고, 모든 연결은 처음부터 끝까지 암호화됩니다.
+
+| Windows | macOS | Android | iPhone · iPad |
+|:---:|:---:|:---:|:---:|
+| [Download](https://github.com/UWorld-Group/uworldremote/releases/latest) | [DMG](https://github.com/UWorld-Group/uworldremote/releases/latest) | Coming soon | Coming soon |
+
+[About the app](https://github.com/UWorld-Group/uworldremote#readme) · [Release notes](https://github.com/UWorld-Group/uworldremote/releases)
+<!-- /app:uworldremote -->
+
 <!-- /cat:productivity -->
 
 <!-- cat:lifestyle -->
